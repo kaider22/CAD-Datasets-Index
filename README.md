@@ -1,7 +1,8 @@
 # CAD Datasets Index
 
 > 开源 CAD 数据集索引与下载指南  
-> 持续更新 | 最后更新：2026-08-22
+> GitHub 仓库：https://github.com/kaider22/CAD-Datasets-Index  
+> 最后更新：2026-08-22
 
 ---
 
@@ -160,4 +161,5 @@ git clone https://github.com/fazhihe/WHUCAD ~/Datasets/CAD/whucad-3d
 
 ## 更新日志
 
-- **2026-08-22** 初始版本，收录 11 个主流开源 CAD 数据集
+- **2026-08-22** 初始版本，收录 11 个主流开源 CAD 数据集  
+- **2026-08-22** 上传至 GitHub，建立索引仓库，方便随时调用
