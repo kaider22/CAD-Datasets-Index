@@ -1,0 +1,12 @@
+﻿dataset_name,author,size,source,license,priority,use_case
+markov-cad-1000h,Markov Labs,256GB,HuggingFace,开源,⭐⭐⭐,CAD GUI Agent训练
+computer-use-large,Markov Labs,152GB,HuggingFace,CC-BY-4.0,⭐⭐,Computer-Use通用训练
+agentnet,xlang-ai,~10GB,HuggingFace,MIT,⭐⭐,GUI Agent轨迹数据
+mm-cad,IIT Madras,~50GB,GitHub+HF,CC BY-NC 4.0,⭐⭐,多模态检索
+whucad-hpsketch,武汉大学,小,GitHub,开源,⭐,2D草图约束研究
+whucad-3d,武汉大学,小,GitHub,开源,⭐,3D参数化建模研究
+seek-cad,Seek-CAD作者,~5GB,Google Drive,开源,⭐,3D CAD生成
+cad-gen-freecad,gNucleus AI,~2GB,HuggingFace,开源,⭐,FreeCAD参数化数据
+videocad,NeurIPS 2026作者,~20GB,arxiv,开源,⭐,UI交互视频学习
+cadfs,CVPR 2026作者,~100GB,官网,开源,⭐,FeatureScript大规模学习
+osworld,xlang-ai,小,GitHub,开源,⭐⭐,GUI Agent基准测试
