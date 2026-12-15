@@ -1,0 +1,43 @@
+name: Submit or Update a CAD / Computer-Use Dataset
+description: Propose adding a new open-source CAD or Computer-Use benchmark dataset to the registry
+title: "[Dataset]: "
+labels: ["dataset", "triage"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Dataset Name
+      placeholder: e.g., AutoCAD Bench v2
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - computer-use-cad
+        - parametric-cad
+        - multimodal-cad
+        - gui-video-cad
+        - general-cua
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL / HuggingFace / GitHub Link
+      placeholder: https://huggingface.co/datasets/...
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: MIT / Apache-2.0 / CC-BY-4.0
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Scale, Formats & Evaluation Protocol
+      placeholder: Describe size (GB), CAD file formats (STEP/DWG/FCStd), and benchmark tasks.

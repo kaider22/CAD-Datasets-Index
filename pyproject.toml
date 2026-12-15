@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad-datasets-index"
+version = "1.0.0"
+description = "Curated benchmark registry, metadata validator, and CLI downloader for Computer-Use GUI Agents and Parametric CAD datasets."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Hui Luo", email = "luoh48142@gmail.com" }
+]
+keywords = [
+  "computer-use",
+  "gui-agent",
+  "cad",
+  "parametric-cad",
+  "datasets",
+  "benchmark",
+  "3d-vision"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+hf = ["huggingface_hub>=0.23.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/kaider22/CAD-Datasets-Index"
+Repository = "https://github.com/kaider22/CAD-Datasets-Index"
+Issues = "https://github.com/kaider22/CAD-Datasets-Index/issues"
+
+[project.scripts]
+cad-datasets = "cad_datasets.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cad_datasets = ["data/*.json"]

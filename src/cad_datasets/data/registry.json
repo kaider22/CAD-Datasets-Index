@@ -1,0 +1,347 @@
+[
+  {
+    "id": "markov-cad-1000h",
+    "name": "Markov CAD 1000 Hours",
+    "category": "computer-use-cad",
+    "organization": "Markov Labs",
+    "venue": "HuggingFace Datasets",
+    "year": 2026,
+    "size_gb": 256.6,
+    "license": "Open Source (Markov)",
+    "modalities": [
+      "screen-video-30fps",
+      "mouse-keyboard-events",
+      "narration",
+      "cad-files",
+      "rubrics"
+    ],
+    "formats": [
+      "DWG",
+      "SLDPRT",
+      "SKP",
+      "CATPart",
+      "RVT",
+      "MP4",
+      "JSON"
+    ],
+    "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+    "hf_repo": "markov-ai/cad-1000-hours",
+    "git_repo": null,
+    "download_method": "huggingface",
+    "summary": "1,021.6 hours across 597 multi-step engineering workflows covering AutoCAD, SOLIDWORKS, SketchUp, CATIA, Revit, and Siemens NX with frame-aligned keystroke/pointer logs and grading rubrics."
+  },
+  {
+    "id": "autocad-bench",
+    "name": "AutoCAD Bench",
+    "category": "computer-use-cad",
+    "organization": "Markov Labs",
+    "venue": "Markov Benchmark Suite",
+    "year": 2026,
+    "size_gb": 4.5,
+    "license": "Open Source",
+    "modalities": [
+      "task-instructions",
+      "execution-environment",
+      "dwg-verification"
+    ],
+    "formats": [
+      "DWG",
+      "JSON"
+    ],
+    "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+    "hf_repo": "markov-ai/cad-1000-hours",
+    "git_repo": null,
+    "download_method": "huggingface",
+    "summary": "50 isolated execution-level AutoCAD tasks evaluating Computer-Use agents via automated output DWG geometric verification."
+  },
+  {
+    "id": "computer-use-large",
+    "name": "Markov Computer-Use Large",
+    "category": "general-cua",
+    "organization": "Markov Labs",
+    "venue": "HuggingFace Datasets",
+    "year": 2026,
+    "size_gb": 152.0,
+    "license": "CC-BY-4.0",
+    "modalities": [
+      "screen-video",
+      "gui-trajectories"
+    ],
+    "formats": [
+      "MP4",
+      "JSON"
+    ],
+    "url": "https://huggingface.co/datasets/markov-ai/computer-use-large",
+    "hf_repo": "markov-ai/computer-use-large",
+    "git_repo": null,
+    "download_method": "huggingface",
+    "summary": "48,478 desktop workflow recordings (~12,300 hours) spanning Blender, AutoCAD, Photoshop, Excel, Salesforce, and VS Code."
+  },
+  {
+    "id": "videocad",
+    "name": "VIDEOCAD",
+    "category": "gui-video-cad",
+    "organization": "VIDEOCAD Authors",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "size_gb": 20.0,
+    "license": "Academic Open Source",
+    "modalities": [
+      "ui-interaction-video",
+      "low-level-ui-actions",
+      "high-level-cad-operations"
+    ],
+    "formats": [
+      "MP4",
+      "JSON"
+    ],
+    "url": "https://arxiv.org/abs/2505.24838",
+    "hf_repo": null,
+    "git_repo": null,
+    "download_method": "manual",
+    "summary": "41,005 annotated browser-based Onshape CAD modeling videos with dual-level timestamps pairing low-level UI events and high-level parametric operations."
+  },
+  {
+    "id": "cadfs",
+    "name": "CADFS",
+    "category": "parametric-cad",
+    "organization": "CADFS Authors",
+    "venue": "CVPR",
+    "year": 2026,
+    "size_gb": 100.0,
+    "license": "Academic Open Source",
+    "modalities": [
+      "featurescript-code",
+      "3d-brep",
+      "text-prompts"
+    ],
+    "formats": [
+      "FeatureScript",
+      "STEP"
+    ],
+    "url": "https://voyleg.github.io/cadfs/",
+    "hf_repo": null,
+    "git_repo": null,
+    "download_method": "manual",
+    "summary": "450,000 real-world parametric CAD models represented in executable FeatureScript across 15 core solid-modeling operations for VLM fine-tuning."
+  },
+  {
+    "id": "cad-gen-freecad",
+    "name": "cad-gen-freecad",
+    "category": "parametric-cad",
+    "organization": "gNucleus AI",
+    "venue": "HuggingFace Datasets",
+    "year": 2026,
+    "size_gb": 2.0,
+    "license": "Apache-2.0",
+    "modalities": [
+      "parametric-feature-tree",
+      "3d-solid"
+    ],
+    "formats": [
+      "FCStd"
+    ],
+    "url": "https://huggingface.co/datasets/gnucleus-ai/cad-gen-freecad",
+    "hf_repo": "gnucleus-ai/cad-gen-freecad",
+    "git_repo": null,
+    "download_method": "huggingface",
+    "summary": "Native FreeCAD (.FCStd) parametric dataset preserving complete editable feature history (Pad, Pocket, Loft, Sweep, Pattern) for RL and programmatic CAD agents."
+  },
+  {
+    "id": "mm-cad",
+    "name": "MM-CAD",
+    "category": "multimodal-cad",
+    "organization": "IIT Madras",
+    "venue": "SGP",
+    "year": 2026,
+    "size_gb": 50.0,
+    "license": "CC-BY-NC-4.0",
+    "modalities": [
+      "isometric-renders",
+      "point-clouds",
+      "hand-sketches",
+      "text",
+      "brep"
+    ],
+    "formats": [
+      "STEP",
+      "PNG",
+      "PLY",
+      "JSON"
+    ],
+    "url": "https://github.com/exanos/MMCAD",
+    "hf_repo": null,
+    "git_repo": "https://github.com/exanos/MMCAD.git",
+    "download_method": "git",
+    "summary": "Cross-modal CAD retrieval benchmark combining MM-CAD:A (33,816 models with sketches, point clouds, and renders) and MM-CAD:B (192,626 annotated ABC models)."
+  },
+  {
+    "id": "seek-cad",
+    "name": "Seek-CAD",
+    "category": "multimodal-cad",
+    "organization": "Seek-CAD Authors",
+    "venue": "ICLR",
+    "year": 2026,
+    "size_gb": 5.0,
+    "license": "MIT",
+    "modalities": [
+      "construction-sequence-json",
+      "text-ssr",
+      "3d-cad"
+    ],
+    "formats": [
+      "JSON",
+      "STEP"
+    ],
+    "url": "https://github.com/Sunny-Hack/Seek-CAD",
+    "hf_repo": null,
+    "git_repo": "https://github.com/Sunny-Hack/Seek-CAD.git",
+    "download_method": "git",
+    "summary": "~40,000 parametric CAD models rich in advanced solid operations (fillet, chamfer, shell, revolve; ~70% ratio) paired with 23,313 Text-SSR descriptions."
+  },
+  {
+    "id": "whucad-hpsketch",
+    "name": "WHUCAD HPSketch (2D)",
+    "category": "parametric-cad",
+    "organization": "Wuhan University CAD Research Group",
+    "venue": "Computer-Aided Design",
+    "year": 2025,
+    "size_gb": 1.2,
+    "license": "Academic Open Source",
+    "modalities": [
+      "2d-parametric-sketch",
+      "geometric-constraints"
+    ],
+    "formats": [
+      "JSON",
+      "SVG"
+    ],
+    "url": "https://github.com/fazhihe/HPSketch",
+    "hf_repo": null,
+    "git_repo": "https://github.com/fazhihe/HPSketch.git",
+    "download_method": "git",
+    "summary": "High-precision 2D parametric CAD sketch dataset with 151,984 geometric primitives, 377,623 profiles, and 29 sketch feature operations."
+  },
+  {
+    "id": "whucad-3d",
+    "name": "WHUCAD 3D Parametric",
+    "category": "parametric-cad",
+    "organization": "Wuhan University CAD Research Group",
+    "venue": "Integrated Computer-Aided Engineering",
+    "year": 2025,
+    "size_gb": 2.5,
+    "license": "Academic Open Source",
+    "modalities": [
+      "3d-feature-vectors",
+      "parametric-history"
+    ],
+    "formats": [
+      "JSON",
+      "STEP"
+    ],
+    "url": "https://github.com/fazhihe/WHUCAD",
+    "hf_repo": null,
+    "git_repo": "https://github.com/fazhihe/WHUCAD.git",
+    "download_method": "git",
+    "summary": "146,066 vector-encoded 3D parametric CAD models covering 4x broader feature-operation diversity than legacy sketch-and-extrude corpora."
+  },
+  {
+    "id": "deepcad",
+    "name": "DeepCAD Dataset",
+    "category": "parametric-cad",
+    "organization": "Columbia University",
+    "venue": "ICCV",
+    "year": 2021,
+    "size_gb": 8.4,
+    "license": "MIT",
+    "modalities": [
+      "cad-command-sequences",
+      "3d-solid"
+    ],
+    "formats": [
+      "JSON",
+      "H5",
+      "STEP"
+    ],
+    "url": "https://github.com/ChrisWu1997/DeepCAD",
+    "hf_repo": null,
+    "git_repo": "https://github.com/ChrisWu1997/DeepCAD.git",
+    "download_method": "git",
+    "summary": "Foundational 178,238 sketch-and-extrude parametric CAD construction sequences widely used as the baseline benchmark for generative CAD transformers."
+  },
+  {
+    "id": "abc-dataset",
+    "name": "ABC: A Big CAD Model Dataset",
+    "category": "parametric-cad",
+    "organization": "NYU Courant / Boston University",
+    "venue": "CVPR",
+    "year": 2019,
+    "size_gb": 350.0,
+    "license": "ABC Academic Terms",
+    "modalities": [
+      "brep",
+      "meshes",
+      "surface-normals",
+      "parametric-curves"
+    ],
+    "formats": [
+      "STEP",
+      "OBJ",
+      "YAML"
+    ],
+    "url": "https://deep-geometry.github.io/abc-dataset/",
+    "hf_repo": null,
+    "git_repo": "https://github.com/deep-geometry/abc-dataset.git",
+    "download_method": "git",
+    "summary": "1,000,000+ B-Rep geometric models with exact analytic surfaces and curves for geometric deep learning, normal estimation, and patch segmentation."
+  },
+  {
+    "id": "agentnet",
+    "name": "AgentNet / OpenCUA",
+    "category": "general-cua",
+    "organization": "XLang Lab",
+    "venue": "NeurIPS Spotlight",
+    "year": 2025,
+    "size_gb": 10.0,
+    "license": "MIT",
+    "modalities": [
+      "gui-trajectories",
+      "reflective-cot",
+      "screenshots"
+    ],
+    "formats": [
+      "Parquet",
+      "JSON",
+      "PNG"
+    ],
+    "url": "https://huggingface.co/datasets/xlangai/AgentNet",
+    "hf_repo": "xlangai/AgentNet",
+    "git_repo": "https://github.com/xlang-ai/OpenCUA.git",
+    "download_method": "huggingface",
+    "summary": "22,625 cross-platform desktop Computer-Use trajectories (avg 18.6 steps across Windows, macOS, and Ubuntu) annotated with reflective Chain-of-Thought."
+  },
+  {
+    "id": "osworld",
+    "name": "OSWorld / OSWorld-Verified",
+    "category": "general-cua",
+    "organization": "XLang Lab",
+    "venue": "NeurIPS",
+    "year": 2024,
+    "size_gb": 1.5,
+    "license": "Apache-2.0",
+    "modalities": [
+      "vm-execution-tasks",
+      "evaluation-scripts"
+    ],
+    "formats": [
+      "JSON",
+      "Python",
+      "Docker/VM"
+    ],
+    "url": "https://github.com/xlang-ai/OSWorld",
+    "hf_repo": null,
+    "git_repo": "https://github.com/xlang-ai/OSWorld.git",
+    "download_method": "git",
+    "summary": "369 real-computer execution-based multimodal agent evaluation tasks across Ubuntu, Windows, and macOS desktop applications."
+  }
+]
